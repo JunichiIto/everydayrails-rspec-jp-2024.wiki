@@ -1,4 +1,4 @@
-## Using the latest environment
+## Using the latest environments
 
 everydayrails-rspec-jp-2024 uses:
 
