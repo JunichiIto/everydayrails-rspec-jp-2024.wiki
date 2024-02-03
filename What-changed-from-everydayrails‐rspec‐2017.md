@@ -6,7 +6,7 @@ everydayrails-rspec-jp-2024 uses:
 - RSpec Rails 6.1
 - Ruby 3.3
 
-The additional gems are also updated to the latest as of January 2024.
+The additional gems are also updated to the latest versions as of January 2024.
 
 - https://github.com/JunichiIto/everydayrails-rspec-jp-2024/blob/47ef50bcec0d28a5dc252721c77cdbfc45cc24be/Gemfile.lock
 
