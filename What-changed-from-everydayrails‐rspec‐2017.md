@@ -10,7 +10,7 @@ The additional gems are also updated to the latest versions as of January 2024.
 
 - https://github.com/JunichiIto/everydayrails-rspec-jp-2024/blob/47ef50bcec0d28a5dc252721c77cdbfc45cc24be/Gemfile.lock
 
-The sample app was born by `rails new everydayrails-rspec-jp-2024` with Rails 7.1. (not using `rails app:update`)
+The sample app was born by `rails new everydayrails-rspec-jp-2024` with Rails 7.1. (not using `rails app:update` from previous versions)
 
 - https://github.com/JunichiIto/everydayrails-rspec-jp-2024/commit/d9c372232e5279126ca2b0f0a7fb5af5c0ada534
 
